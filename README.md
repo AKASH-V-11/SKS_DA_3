@@ -1,5 +1,7 @@
 # 💼 SAIKET SYSTEMS – DATA ANALYSIS INTERNSHIP  
 ---
+## 🚀 PROJECT: CUSTOMER CHURN ANALYSIS AND PREDICTION
+---
 
 # 📊 Task 3 – Customer Segmentation  
 **Domain:** Data Analysis  
